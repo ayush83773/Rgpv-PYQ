@@ -1,0 +1,48 @@
+export const semesters = [
+  { number: 1, title: "Foundation Semester", description: "Core fundamentals and introductory subjects.", resources: 2 },
+  { number: 2, title: "Core Fundamentals", description: "Programming foundations and mathematics.", resources: 2 },
+  { number: 3, title: "Data Foundations", description: "Data structures and analytical foundations.", resources: 2 },
+  { number: 4, title: "Applied Analytics", description: "Databases, statistics and applied computing.", resources: 2 },
+  { number: 5, title: "Machine Learning", description: "ML concepts and data-driven systems.", resources: 2 },
+  { number: 6, title: "Advanced Topics", description: "Advanced models and intelligent systems.", resources: 2 },
+  { number: 7, title: "Specialization", description: "Specialized and project-oriented learning.", resources: 2 },
+  { number: 8, title: "Final Semester", description: "Capstone preparation and professional skills.", resources: 2 },
+]
+
+export const subjects = [
+  { id: "ds-101", name: "Engineering Mathematics I", code: "SAMPLE", semester: 1, papers: 2, category: "Foundation" },
+  { id: "ds-102", name: "Programming Fundamentals", code: "SAMPLE", semester: 1, papers: 1, category: "Programming" },
+  { id: "ds-201", name: "Engineering Mathematics II", code: "SAMPLE", semester: 2, papers: 1, category: "Foundation" },
+  { id: "ds-202", name: "Object-Oriented Programming", code: "SAMPLE", semester: 2, papers: 1, category: "Programming" },
+  { id: "ds-301", name: "Data Structures", code: "SAMPLE", semester: 3, papers: 2, category: "Computer Science" },
+  { id: "ds-302", name: "Discrete Mathematics", code: "SAMPLE", semester: 3, papers: 1, category: "Foundation" },
+  { id: "ds-401", name: "Database Management Systems", code: "SAMPLE", semester: 4, papers: 2, category: "Computer Science" },
+  { id: "ds-402", name: "Probability and Statistics", code: "SAMPLE", semester: 4, papers: 1, category: "Foundation" },
+  { id: "ds-501", name: "Introduction to Machine Learning", code: "SAMPLE", semester: 5, papers: 2, category: "Data Science" },
+  { id: "ds-502", name: "Data Visualization", code: "SAMPLE", semester: 5, papers: 1, category: "Data Science" },
+  { id: "ds-601", name: "Deep Learning Foundations", code: "SAMPLE", semester: 6, papers: 1, category: "Data Science" },
+  { id: "ds-602", name: "Big Data Systems", code: "SAMPLE", semester: 6, papers: 1, category: "Data Science" },
+  { id: "ds-701", name: "Natural Language Processing", code: "SAMPLE", semester: 7, papers: 1, category: "Specialization" },
+  { id: "ds-702", name: "Data Science Project", code: "SAMPLE", semester: 7, papers: 1, category: "Project" },
+  { id: "ds-801", name: "Professional Practice", code: "SAMPLE", semester: 8, papers: 1, category: "Professional" },
+  { id: "ds-802", name: "Capstone Project", code: "SAMPLE", semester: 8, papers: 1, category: "Project" },
+]
+
+export const papers = [
+  { id: 1, subject: "Engineering Mathematics I", code: "SAMPLE", semester: 1, year: 2025, type: "End Semester", format: "PDF", file: "/resources/demo-engineering-mathematics.pdf" },
+  { id: 2, subject: "Programming Fundamentals", code: "SAMPLE", semester: 1, year: 2024, type: "End Semester", format: "PDF", file: "/resources/demo-programming-fundamentals.pdf" },
+  { id: 3, subject: "Engineering Mathematics II", code: "SAMPLE", semester: 2, year: 2025, type: "End Semester", format: "PDF", file: "/resources/demo-engineering-mathematics-ii.pdf" },
+  { id: 4, subject: "Object-Oriented Programming", code: "SAMPLE", semester: 2, year: 2023, type: "End Semester", format: "PDF", file: "/resources/demo-object-oriented-programming.pdf" },
+  { id: 5, subject: "Data Structures", code: "SAMPLE", semester: 3, year: 2025, type: "End Semester", format: "PDF", file: "/resources/demo-data-structures.pdf" },
+  { id: 6, subject: "Discrete Mathematics", code: "SAMPLE", semester: 3, year: 2024, type: "Mid Semester", format: "PDF", file: "/resources/demo-discrete-mathematics.pdf" },
+  { id: 7, subject: "Database Management Systems", code: "SAMPLE", semester: 4, year: 2025, type: "End Semester", format: "PDF", file: "/resources/demo-database-management.pdf" },
+  { id: 8, subject: "Probability and Statistics", code: "SAMPLE", semester: 4, year: 2023, type: "End Semester", format: "PDF", file: "/resources/demo-probability-statistics.pdf" },
+  { id: 9, subject: "Introduction to Machine Learning", code: "SAMPLE", semester: 5, year: 2025, type: "End Semester", format: "PDF", file: "/resources/demo-machine-learning.pdf" },
+  { id: 10, subject: "Data Visualization", code: "SAMPLE", semester: 5, year: 2024, type: "Practical", format: "PDF", file: "/resources/demo-data-visualization.pdf" },
+  { id: 11, subject: "Deep Learning Foundations", code: "SAMPLE", semester: 6, year: 2025, type: "End Semester", format: "PDF", file: "/resources/demo-deep-learning.pdf" },
+  { id: 12, subject: "Big Data Systems", code: "SAMPLE", semester: 6, year: 2024, type: "End Semester", format: "PDF", file: "/resources/demo-big-data.pdf" },
+  { id: 13, subject: "Natural Language Processing", code: "SAMPLE", semester: 7, year: 2025, type: "End Semester", format: "PDF", file: "/resources/demo-natural-language-processing.pdf" },
+  { id: 14, subject: "Data Science Project", code: "SAMPLE", semester: 7, year: 2024, type: "Project", format: "PDF", file: "/resources/demo-data-science-project.pdf" },
+  { id: 15, subject: "Professional Practice", code: "SAMPLE", semester: 8, year: 2025, type: "Internal", format: "PDF", file: "/resources/demo-professional-practice.pdf" },
+  { id: 16, subject: "Capstone Project", code: "SAMPLE", semester: 8, year: 2024, type: "Project", format: "PDF", file: "/resources/demo-capstone-project.pdf" },
+]
